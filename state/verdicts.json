@@ -2821,6 +2821,100 @@
   "v": 2,
   "verdict": "match"
  },
+ "122666": {
+  "checked": "2026-11-29",
+  "row": {
+   "action": "REVÊTEMENT",
+   "annonceur": "Direction de la formation et de l'enseignement professionnels",
+   "code_annonce": "007/2026",
+   "commune": "/",
+   "date_echeance": "2027-01-31",
+   "date_parution": "2026-11-29",
+   "date_parution_ao": "08/10/2026",
+   "delai": "/",
+   "entreprise_concernee": "ETB KIHEL  ABDERAHMANE",
+   "id": "122666",
+   "lots": [
+    {
+     "budget": "3 893 680 .00 DA",
+     "commune": "ABDELMOULA",
+     "delai": "20 JOURS",
+     "entreprise_attributaire": "ETB KIHEL ABDERAHMANE",
+     "in_scope": true,
+     "numero": "06",
+     "objet": "Revêtement en gazon synthétique terrain type Matico - Annexe Abdelmoula."
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "TERRAIN",
+   "run_id": "2026-11-29_16-01-20",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-11-29/122666/AM_122666_20261129_81559_24109_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-11-29T16:10:43.393367",
+   "slug": "158232-suivi-travaux-de-revetement-en-gazon-synthetique-de-six-terrains-type-matico-au-niveau-des-etablissements-de-la-formation-professionnelle-insfp-naama-et-cfpa-mecheria-1-ain-sefra-1-ain-sefra-2-mekmen-benamar-annexe-abdelmoula",
+   "titre": "Suivi, travaux de revêtement en gazon synthétique de six terrains type Matico au niveau des établissements de la formation professionnelle : INSFP Naama et CFPA : Mechéria 1, Ain Sefra 1, Ain Sefra 2, Mekmen Benamar, Annexe Abdelmoula.",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/158232-suivi-travaux-de-revetement-en-gazon-synthetique-de-six-terrains-type-matico-au-niveau-des-etablissements-de-la-formation-professionnelle-insfp-naama-et-cfpa-mecheria-1-ain-sefra-1-ain-sefra-2-mekmen-benamar-annexe-abdelmoula",
+   "wilaya": "Naâma"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "122782": {
+  "checked": "2026-11-29",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "122921": {
+  "checked": "2026-11-29",
+  "row": {
+   "action": "RÉALISATION",
+   "annonceur": "Dep de la wilaya de Chlef",
+   "code_annonce": "28/2026",
+   "commune": "CHLEF",
+   "date_echeance": "2026-12-13",
+   "date_parution": "2026-11-29",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "122921",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "CHLEF",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "TRANCHE FERME",
+     "objet": "BLOC PEDAGOGIQUE + ADMINISTRATION + AUDITORIUM + SANITAIRE FILLES ET GARCONS + TRAVAUX DES VRD + BACHE A EAU + CLOTURE + STADE EN GAZON SYNTHETIQUE + POSTE TRANSFORMATEUR PS1 + ENERGIE SOLAIRE PHOTOVOLTAIQUE"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE",
+   "run_id": "2026-11-29_16-01-20",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-11-29/122921/AM_122921_20261129_101555_75110_ad.jpg",
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-11-29/122921/AM_122921_20261129_101555_13730_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-11-29T16:05:06.605733",
+   "slug": "921373-realisation-dun-college-type-7800r-a-hay-el-gaz-commune-de-chlef-repartie-en-deux-tranches",
+   "titre": "Réalisation d'un collège type 7/800r a hay el gaz commune de Chlef, répartie en deux tranches",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/921373-realisation-dun-college-type-7800r-a-hay-el-gaz-commune-de-chlef-repartie-en-deux-tranches",
+   "wilaya": "Chlef"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
