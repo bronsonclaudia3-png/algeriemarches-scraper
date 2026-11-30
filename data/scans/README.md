@@ -4,6 +4,7 @@
 
 | Date | Matched Ads | Gallery Link |
 | :---: | :---: | :---: |
+| **2026-11-30** | 1 ad | [📂 Browse Scans](2026-11-30/) |
 | **2026-11-29** | 2 ads | [📂 Browse Scans](2026-11-29/) |
 | **2026-11-25** | 5 ads | [📂 Browse Scans](2026-11-25/) |
 | **2026-11-24** | 3 ads | [📂 Browse Scans](2026-11-24/) |

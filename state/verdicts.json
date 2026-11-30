@@ -2915,6 +2915,56 @@
   "v": 2,
   "verdict": "match"
  },
+ "123808": {
+  "checked": "2026-11-30",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "124086": {
+  "checked": "2026-11-30",
+  "row": {
+   "action": "AMÉNAGEMENT",
+   "annonceur": "commune de Tazgait",
+   "code_annonce": "04/2026",
+   "commune": "TAZGAIT",
+   "date_echeance": "2026-12-09",
+   "date_parution": "2026-11-30",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "124086",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "TAZGAIT",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "تهيئة أرضية ملعب بلدي أو مركب رياضي لكرة القدم بالعشب الاصطناعي"
+    }
+   ],
+   "montant": 1962,
+   "nbr_jours": 0,
+   "ptype": "STADE MUNICIPAL",
+   "run_id": "2026-11-30_19-58-28",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-11-30/124086/AM_124086_20261130_142144_23227_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-11-30T20:01:54.458991",
+   "slug": "185029-amenagement-dune-aire-de-jeu-de-stade-municipal-cite-du-05-juillet-1962-tranche-03",
+   "titre": "Aménagement d'une aire de jeu de stade municipal Cité du 05 juillet 1962 - tranche 03.",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/185029-amenagement-dune-aire-de-jeu-de-stade-municipal-cite-du-05-juillet-1962-tranche-03",
+   "wilaya": "Mostaganem"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
