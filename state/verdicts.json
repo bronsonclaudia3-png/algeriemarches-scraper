@@ -2965,6 +2965,145 @@
   "v": 2,
   "verdict": "match"
  },
+ "124543": {
+  "checked": "2026-12-02",
+  "row": {
+   "action": "RÉALISATION",
+   "annonceur": "Établissement public de gestion de l'Office des sports et de la jeunesse de la commune de Sétif",
+   "code_annonce": "06/2026",
+   "commune": "SETIF",
+   "date_echeance": "2027-02-28",
+   "date_parution": "2026-11-30",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "مؤسسة أشغال البناء زیغم ولید",
+   "id": "124543",
+   "lots": [
+    {
+     "budget": "3.548.758,50 DA",
+     "commune": "SETIF",
+     "delai": "25 JOURS",
+     "entreprise_attributaire": "EURL ACHGHAL EL BENA ZEGHAM WAHID",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "إنجاز الملعب الجواري 01 لحي زيور السعيد (بير النسا) وتغطيته بالعشب الاصطناعي"
+    },
+    {
+     "budget": "3.548.758,50 DA",
+     "commune": "SETIF",
+     "delai": "25 JOURS",
+     "entreprise_attributaire": "EURL ACHGHAL EL BENA ZEGHAM WAHID",
+     "in_scope": true,
+     "numero": "02",
+     "objet": "إنجاز الملعب الجواري 02 لحي زيور السعيد (بير النسا) وتغطيته بالعشب الاصطناعي"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE DE PROXIMITÉ",
+   "run_id": "2026-12-02_04-02-06",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-11-30/124543/AM_124543_2026121_94617_72956_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-02T04:08:38.822430",
+   "slug": "776985-realisation-des-stades-de-proximite-en-gazon-synthetique",
+   "titre": "Réalisation des stades de proximité en gazon synthétique ",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/776985-realisation-des-stades-de-proximite-en-gazon-synthetique",
+   "wilaya": "Sétif"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "124546": {
+  "checked": "2026-12-02",
+  "row": {
+   "action": "REVÊTEMENT",
+   "annonceur": "Établissement public de gestion de l'Office des sports et de la jeunesse de la commune de Sétif",
+   "code_annonce": "07/2026",
+   "commune": "SETIF",
+   "date_echeance": "2027-02-28",
+   "date_parution": "2026-11-30",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "مؤسسة أشغال البناء زیغم ولید",
+   "id": "124546",
+   "lots": [
+    {
+     "budget": "3.221.568,00 دج",
+     "commune": "SETIF",
+     "delai": "25 يوما",
+     "entreprise_attributaire": "EURL Achkal El Bina Zighem Walid",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "الحصة 01 : توسعة الملعب الجواري لحي الباسي و تغطيته بالعشب الاصطناعي"
+    },
+    {
+     "budget": "3.427.200,00 دج",
+     "commune": "SETIF",
+     "delai": "25 يوما",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "02",
+     "objet": "الحصة 02: توسعة الملعب الجواري لحيقة زعيم الشريف (لاراش) و تغطيته بالعشب الاصطناعي"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE DE PROXIMITÉ",
+   "run_id": "2026-12-02_04-02-06",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-11-30/124546/AM_124546_2026121_94659_99138_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-02T04:08:32.681652",
+   "slug": "155594-extension-des-stades-de-proximite-en-gazon-synthetique",
+   "titre": "Extension des stades de proximité en gazon synthétique ",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/155594-extension-des-stades-de-proximite-en-gazon-synthetique",
+   "wilaya": "Sétif"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "124663": {
+  "checked": "2026-12-02",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "124858": {
+  "checked": "2026-12-02",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "124973": {
+  "checked": "2026-12-02",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "124978": {
+  "checked": "2026-12-02",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125063": {
+  "checked": "2026-12-02",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
