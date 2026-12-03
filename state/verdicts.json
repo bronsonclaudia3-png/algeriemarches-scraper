@@ -3104,6 +3104,275 @@
   "v": 2,
   "verdict": "reject"
  },
+ "125220": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125316": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125340": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125377": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125490": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125605": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "125618": {
+  "checked": "2026-12-03",
+  "row": {
+   "action": "TRAVAUX",
+   "annonceur": "Hôtel Four Points by Sheraton d'Oran",
+   "code_annonce": "09/2026",
+   "commune": "ORAN",
+   "date_echeance": "2027-02-28",
+   "date_parution": "2026-12-02",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "sarl tapidor",
+   "id": "125618",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "ORAN",
+     "delai": "/",
+     "entreprise_attributaire": "SARL TAPIDOR",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "Projet de Remplacement de la moquette des 170 chambres (Fourniture et pose)"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "MOQUETTE",
+   "run_id": "2026-12-03_08-43-51",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-02/125618/AM_125618_2026122_12529_36334_ad.jpg"
+   ],
+   "scope": "TAPIS",
+   "scraped_at": "2026-12-03T08:51:59.245837",
+   "slug": "986610-remplacement-de-la-moquette-des-170-chambres",
+   "titre": "Remplacement de la moquette des 170 chambres ",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/986610-remplacement-de-la-moquette-des-170-chambres",
+   "wilaya": "Oran"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "125735": {
+  "checked": "2026-12-03",
+  "row": {
+   "action": "RÉHABILITATION",
+   "annonceur": "Djs de la wilaya de Mostaganem",
+   "code_annonce": "04/2026",
+   "commune": "MOSTAGANEM",
+   "date_echeance": "2027-02-28",
+   "date_parution": "2026-12-02",
+   "date_parution_ao": "05/11/2026",
+   "delai": "/",
+   "entreprise_concernee": "SARL KENZ",
+   "id": "125735",
+   "lots": [
+    {
+     "budget": "180 705 070.00 DA",
+     "commune": "MOSTAGANEM",
+     "delai": "/",
+     "entreprise_attributaire": "Groupement : EURL GAZANIA - SARL. Master Green Work - SARL. KENZ",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "Réhabilitation du terrain de football Mohamed Bensaid à Mostaganem en gazon naturel hybrid"
+    }
+   ],
+   "montant": "180 705 070.00 DA",
+   "nbr_jours": 0,
+   "ptype": "STADE",
+   "run_id": "2026-12-03_08-43-51",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-02/125735/AM_125735_2026122_13450_47158_ad.jpg",
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-02/125735/AM_125735_2026122_13450_72321_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-03T08:51:53.471344",
+   "slug": "809536-rehabilitation-des-stades-et-terrain-de-sport-a-travers-la-wilaya-de-mostaganem",
+   "titre": "Réhabilitation des Stades et Terrain de Sport à Travers la Wilaya de Mostaganem",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/809536-rehabilitation-des-stades-et-terrain-de-sport-a-travers-la-wilaya-de-mostaganem",
+   "wilaya": "Mostaganem"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "125933": {
+  "checked": "2026-12-03",
+  "row": {
+   "action": "RÉALISATION",
+   "annonceur": "Djs de la wilaya de Sétif",
+   "code_annonce": "02/12/2026",
+   "commune": "/",
+   "date_echeance": "2026-12-16",
+   "date_parution": "2026-12-02",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "125933",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "AIN ABADA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية عين عبادة"
+    },
+    {
+     "budget": "/",
+     "commune": "AIN EL ROUA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "02",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية عين الروى"
+    },
+    {
+     "budget": "/",
+     "commune": "EL TALLA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "03",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية التلة القثاء"
+    },
+    {
+     "budget": "/",
+     "commune": "BOUHAFRA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "04",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية بني فودة"
+    },
+    {
+     "budget": "/",
+     "commune": "AIN OULMAN",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "05",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية عين ولمان"
+    },
+    {
+     "budget": "/",
+     "commune": "BEYA BAHRDJ",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "06",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية بيضاء برج"
+    },
+    {
+     "budget": "/",
+     "commune": "MEZLUQ",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "07",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية مزلوق"
+    },
+    {
+     "budget": "/",
+     "commune": "AMOUCHA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "08",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية عموشة"
+    },
+    {
+     "budget": "/",
+     "commune": "AZAL",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "09",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية آزال"
+    },
+    {
+     "budget": "/",
+     "commune": "EL TALLA EL ZARKA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "10",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية التلة الزرقاء"
+    },
+    {
+     "budget": "/",
+     "commune": "BANI WARTILANE",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "11",
+     "objet": "إنجاز ملعب رياضي جواري بالعشب الاصطناعي بلدية بني ورتيلان"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "TERRAIN DE SPORT",
+   "run_id": "2026-12-03_08-43-51",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-02/125933/AM_125933_2026122_152536_51304_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-03T08:46:28.041776",
+   "slug": "510955-realisation-de-11-terrains-de-sport-de-proximite-en-gazon-synthetique-dans-les-communes",
+   "titre": "Réalisation de 11 terrains de sport de proximité en gazon synthétique dans les communes",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/510955-realisation-de-11-terrains-de-sport-de-proximite-en-gazon-synthetique-dans-les-communes",
+   "wilaya": "Sétif"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
+ "125980": {
+  "checked": "2026-12-03",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
