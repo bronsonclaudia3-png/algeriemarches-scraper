@@ -3373,6 +3373,163 @@
   "v": 2,
   "verdict": "reject"
  },
+ "126111": {
+  "checked": "2026-12-04",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "126519": {
+  "checked": "2026-12-04",
+  "row": {
+   "action": "RÉHABILITATION",
+   "annonceur": "Djs de la wilaya de Relizane",
+   "code_annonce": "08/2026",
+   "commune": "RELIZANE",
+   "date_echeance": "2026-12-17",
+   "date_parution": "2026-12-03",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "126519",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "RELIZANE",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à CSP Dallas Relizane"
+    },
+    {
+     "budget": "/",
+     "commune": "BENI DERGOUN",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "02",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à CSP Beni Dergoun zemmoura"
+    },
+    {
+     "budget": "/",
+     "commune": "SIDI KHATTAB",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "03",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Sidi Khattab"
+    },
+    {
+     "budget": "/",
+     "commune": "OUED RHIOU",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "04",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à côté de la piscine (25 m) à Oued Rhiou"
+    },
+    {
+     "budget": "/",
+     "commune": "MAZOUNA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "05",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Mazouna"
+    },
+    {
+     "budget": "/",
+     "commune": "EL HAMEDENA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "06",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à El Hamedena"
+    },
+    {
+     "budget": "/",
+     "commune": "MEDIOUNA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "07",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Mediouna"
+    },
+    {
+     "budget": "/",
+     "commune": "RAMKA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "08",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Ramka"
+    },
+    {
+     "budget": "/",
+     "commune": "OULED YIECH",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "09",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Ouled Yiech"
+    },
+    {
+     "budget": "/",
+     "commune": "OUARIZANE",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "10",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Ouarizane"
+    },
+    {
+     "budget": "/",
+     "commune": "OUED RHIOU",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "11",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Oued Rhiou Zenania"
+    },
+    {
+     "budget": "/",
+     "commune": "RELIZANE",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "12",
+     "objet": "Réhabilitation d'un terrain sportif de proximité en gazon synthétique à Chemirik Relizane"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "TERRAIN SPORTIF DE PROXIMITÉ",
+   "run_id": "2026-12-04_15-41-33",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-03/126519/AM_126519_2026123_124249_31420_ad.jpg",
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-03/126519/AM_126519_2026123_124249_67326_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-04T15:44:17.391119",
+   "slug": "338374-rehabilitation-de-douze-12-terrains-sportifs-de-proximite-en-gazon-synthetique-a-travers-la-wilaya-de-relizane",
+   "titre": "Réhabilitation de douze (12) terrains sportifs de proximité en gazon synthétique à Travers la Wilaya de Relizane.",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/338374-rehabilitation-de-douze-12-terrains-sportifs-de-proximite-en-gazon-synthetique-a-travers-la-wilaya-de-relizane",
+   "wilaya": "Relizane"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
+ "126803": {
+  "checked": "2026-12-04",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
