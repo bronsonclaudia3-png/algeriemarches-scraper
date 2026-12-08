@@ -3614,6 +3614,27 @@
   "v": 2,
   "verdict": "reject"
  },
+ "129123": {
+  "checked": "2026-12-08",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "129281": {
+  "checked": "2026-12-08",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "129443": {
+  "checked": "2026-12-08",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
