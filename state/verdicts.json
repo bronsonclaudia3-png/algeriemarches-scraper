@@ -3635,6 +3635,65 @@
   "v": 2,
   "verdict": "reject"
  },
+ "129712": {
+  "checked": "2026-12-09",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "129778": {
+  "checked": "2026-12-09",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "130303": {
+  "checked": "2026-12-09",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "130399": {
+  "checked": "2026-12-09",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "130447": {
+  "checked": "2026-12-09",
+  "row": {
+   "action": "RÉHABILITATION",
+   "annonceur": "Chlef",
+   "code_annonce": "",
+   "commune": "/",
+   "date_echeance": "",
+   "date_parution": "2026-12-08",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "130447",
+   "lots": [],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE DE PROXIMITÉ",
+   "run_id": "2026-12-09_22-07-16",
+   "scans": [],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-09T22:16:11.788725",
+   "slug": "102501-rehabilitation-stade-de-proximite-en-gazon-synthetique",
+   "titre": "Réhabilitation stade de proximité en gazon synthétique",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/102501-rehabilitation-stade-de-proximite-en-gazon-synthetique",
+   "wilaya": "Chlef"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
