@@ -3805,6 +3805,58 @@
   "v": 2,
   "verdict": "match"
  },
+ "133286": {
+  "checked": "2026-12-15",
+  "row": {
+   "action": "RÉALISATION",
+   "annonceur": "",
+   "code_annonce": "",
+   "commune": "/",
+   "date_echeance": "",
+   "date_parution": "2026-12-13",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "133286",
+   "lots": [],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE DE PROXIMITÉ",
+   "run_id": "2026-12-15_03-15-02",
+   "scans": [],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-15T03:17:55.241996",
+   "slug": "818240-realisation-du-stade-de-proximite-en-gazon-synthetique",
+   "titre": "Réalisation du stade de proximité en gazon synthétique ",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/818240-realisation-du-stade-de-proximite-en-gazon-synthetique",
+   "wilaya": "Relizane"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "133294": {
+  "checked": "2026-12-15",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "133376": {
+  "checked": "2026-12-15",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "133802": {
+  "checked": "2026-12-15",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
