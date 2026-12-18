@@ -3985,6 +3985,51 @@
   "v": 2,
   "verdict": "reject"
  },
+ "136412": {
+  "checked": "2026-12-18",
+  "row": {
+   "action": "RÉHABILITATION",
+   "annonceur": "Mascara",
+   "code_annonce": "",
+   "commune": "/",
+   "date_echeance": "",
+   "date_parution": "2026-12-16",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "136412",
+   "lots": [],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE DE PROXIMITÉ",
+   "run_id": "2026-12-18_13-40-09",
+   "scans": [],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-18T13:45:04.859539",
+   "slug": "995438-travaux-de-rehabilitation-du-stade-de-proximite-en-gazon-synthetique",
+   "titre": "Travaux de réhabilitation du stade de proximité en gazon synthétique ",
+   "type_annonce": "avis-attribution",
+   "url": "https://algeriemarches.com/annonces/995438-travaux-de-rehabilitation-du-stade-de-proximite-en-gazon-synthetique",
+   "wilaya": "Mascara"
+  },
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "match"
+ },
+ "136619": {
+  "checked": "2026-12-18",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "136626": {
+  "checked": "2026-12-18",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
