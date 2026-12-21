@@ -4118,6 +4118,55 @@
   "v": 2,
   "verdict": "reject"
  },
+ "137458": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "137480": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "137558": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "137618": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "137765": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "137883": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "137977": {
+  "checked": "2026-12-21",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
