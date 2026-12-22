@@ -4167,6 +4167,57 @@
   "v": 2,
   "verdict": "reject"
  },
+ "138444": {
+  "checked": "2026-12-22",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "138677": {
+  "checked": "2026-12-22",
+  "row": {
+   "action": "RÉALISATION",
+   "annonceur": "Commune de Dellys",
+   "code_annonce": "09/2026",
+   "commune": "DELLYS",
+   "date_echeance": "2027-01-05",
+   "date_parution": "2026-12-22",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "138677",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "DELLYS",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "/",
+     "objet": "Réalisation d'un terrain de sport de proximité en gazon synthétique au village Assouaf à Dellys"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "TERRAIN DE SPORT",
+   "run_id": "2026-12-22_14-49-26",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-22/138677/AM_138677_20261222_103121_19327_ad.jpg",
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-22/138677/AM_138677_20261222_103121_27235_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-22T14:52:29.730492",
+   "slug": "511941-realisation-dun-terrain-de-sport-de-proximite-en-gazon-synthetique-au-village-assouaf-a-dellys",
+   "titre": "Réalisation d'un terrain de sport de proximité en gazon synthétique au village Assouaf à Dellys",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/511941-realisation-dun-terrain-de-sport-de-proximite-en-gazon-synthetique-au-village-assouaf-a-dellys",
+   "wilaya": "Boumerdès"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
