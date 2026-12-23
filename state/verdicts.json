@@ -4218,6 +4218,128 @@
   "v": 2,
   "verdict": "match"
  },
+ "139451": {
+  "checked": "2026-12-23",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "139570": {
+  "checked": "2026-12-23",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "139620": {
+  "checked": "2026-12-23",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "139737": {
+  "checked": "2026-12-23",
+  "row": {
+   "action": "RÉHABILITATION",
+   "annonceur": "Djs de la wilaya de Sétif",
+   "code_annonce": "23.12.2026",
+   "commune": "/",
+   "date_echeance": "2027-01-06",
+   "date_parution": "2026-12-23",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "139737",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "/",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "réhabilitation du stade communal serj el ghoul"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE COMMUNAL",
+   "run_id": "2026-12-23_14-40-05",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-23/139737/AM_139737_20261223_121657_99256_ad.jpg",
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-23/139737/AM_139737_20261223_121657_81617_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-23T14:45:53.813295",
+   "slug": "813316-rehabilitation-du-stade-communal-serj-el-ghoul",
+   "titre": "Réhabilitation du stade communal serj el ghoul",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/813316-rehabilitation-du-stade-communal-serj-el-ghoul",
+   "wilaya": "Sétif"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
+ "139824": {
+  "checked": "2026-12-23",
+  "row": {
+   "action": "REVÊTEMENT",
+   "annonceur": "Djs de la wilaya de Sétif",
+   "code_annonce": "",
+   "commune": "TACHOUDA",
+   "date_echeance": "2027-01-06",
+   "date_parution": "2026-12-23",
+   "date_parution_ao": "/",
+   "delai": "/",
+   "entreprise_concernee": "",
+   "id": "139824",
+   "lots": [
+    {
+     "budget": "/",
+     "commune": "TACHOUDA",
+     "delai": "/",
+     "entreprise_attributaire": "/",
+     "in_scope": true,
+     "numero": "01",
+     "objet": "réhabilitation du stade communal tachouda et son revêtement en gazon synthétique"
+    }
+   ],
+   "montant": "",
+   "nbr_jours": 0,
+   "ptype": "STADE COMMUNAL",
+   "run_id": "2026-12-23_14-40-05",
+   "scans": [
+    "/home/runner/work/algeriemarches-scraper/algeriemarches-scraper/data/scans/2026-12-23/139824/AM_139824_20261223_124453_69164_ad.jpg"
+   ],
+   "scope": "GAZON",
+   "scraped_at": "2026-12-23T14:45:45.826912",
+   "slug": "263322-rehabilitation-du-stade-communal-tachouda-et-son-revetement-en-gazon",
+   "titre": "Réhabilitation du stade communal tachouda et son revêtement en gazon",
+   "type_annonce": "appels-doffres",
+   "url": "https://algeriemarches.com/annonces/263322-rehabilitation-du-stade-communal-tachouda-et-son-revetement-en-gazon",
+   "wilaya": "Sétif"
+  },
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "match"
+ },
+ "139843": {
+  "checked": "2026-12-23",
+  "reason": "no explicit gazon/tapis in text or scan",
+  "type": "appels-doffres",
+  "v": 2,
+  "verdict": "reject"
+ },
+ "140059": {
+  "checked": "2026-12-23",
+  "reason": "no explicit gazon/tapis and no scan",
+  "type": "avis-attribution",
+  "v": 2,
+  "verdict": "reject"
+ },
  "94634": {
   "checked": "2026-10-24",
   "reason": "no explicit gazon/tapis in text or scan",
